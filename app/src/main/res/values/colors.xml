@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Tema Claro -->
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="secondary">#00BCD4</color>
+    <color name="secondary_dark">#0097A7</color>
+
+    <!-- Tema Oscuro -->
+    <color name="primary_dark_theme">#2196F3</color>
+    <color name="primary_dark_theme_variant">#1565C0</color>
+    <color name="secondary_dark_theme">#00BCD4</color>
+    <color name="secondary_dark_theme_variant">#0097A7</color>
+    <color name="background_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+</resources>
+
